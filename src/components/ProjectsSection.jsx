@@ -3,22 +3,23 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
+    title: "Yoga Class Landing Page",
+    description:
+      "A calm landing page for a beginner-friendly yoga class, built with React and Tailwind CSS.",
     image: "/projects/project1.png",
     tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://www.innerpeaceyoga.online/",
+    githubUrl: "https://github.com/nitinsahu05/YOGA-CLASSES",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "MediOrbit Doctor Booking",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "A health care website to find the right doctor and book an appointment in minutes.",
     image: "/projects/project2.png",
     tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://mediorbit.vercel.app/",
+    githubUrl: "https://github.com/nitinsahu05/mediorbit",
   },
   {
     id: 3,
@@ -27,8 +28,8 @@ const projects = [
       "Full-featured e-commerce platform with user authentication and payment processing.",
     image: "/projects/project3.png",
     tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://e-commerce-lac-nine.vercel.app/auth/login",
+    githubUrl: "https://github.com/nitinsahu05/E-commerce-",
   },
 ];
 
@@ -42,8 +43,8 @@ export const ProjectsSection = () => {
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          Here are some of my recent projects. Each project was carefully
-          crafted with attention to detail, performance, and user experience.
+          Here are some projects I built while learning web development. Each
+          one helped me practice design, code, and problem solving.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -52,11 +53,11 @@ export const ProjectsSection = () => {
               key={key}
               className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
             >
-              <div className="h-48 overflow-hidden">
+              <div className="aspect-[2/1] overflow-hidden">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
 
